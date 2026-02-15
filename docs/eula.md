@@ -1,6 +1,6 @@
 # End-User License Agreement
 
-**Last updated:** [DATE]
+**Last updated:** 15.02.2026
 
 ## Agreement
 
@@ -36,7 +36,7 @@ You may disconnect the app at any time by revoking access in QuickBooks or remov
 
 ## Contact
 
-For questions about these terms, contact: **[your-email@example.com]**
+For questions about these terms, contact: **ru8lan.99@gmail.com**
 
 ---
 
