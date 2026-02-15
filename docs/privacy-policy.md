@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** [DATE]
+**Last updated:** 15.02.2026
 
 ## Overview
 
@@ -31,7 +31,7 @@ Access to your QuickBooks data uses OAuth 2.0. Credentials are stored in GCP Sec
 
 ## Contact
 
-For privacy-related questions, contact: **[your-email@example.com]**
+For privacy-related questions, contact: **ru8lan.99@gmail.com**
 
 ---
 
